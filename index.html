@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Abacus Practice Studio</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🧮</text></svg>" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+  <header class="topbar no-print">
+    <a href="#/home" class="brand"><span class="brand-icon">🧮</span><span>Abacus Practice Studio</span></a>
+    <button class="nav-toggle" id="navToggle" aria-label="Menu">☰</button>
+    <nav class="nav" id="nav">
+      <a href="#/home" data-route="home">Home</a>
+      <a href="#/abacus" data-route="abacus">Abacus</a>
+      <a href="#/exam" data-route="exam">Mock Exam</a>
+      <a href="#/worksheet" data-route="worksheet">Worksheets</a>
+      <a href="#/progress" data-route="progress">Progress</a>
+      <a href="#/settings" data-route="settings">Settings</a>
+    </nav>
+  </header>
+
+  <main id="app" class="container"></main>
+
+  <script src="js/generators.js"></script>
+  <script src="js/abacus.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
