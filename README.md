@@ -13,6 +13,8 @@ take timed mock exams for Levels 1–10, print worksheets and track progress –
 ![No dependencies](https://img.shields.io/badge/dependencies-none-success)
 ![License: MIT](https://img.shields.io/badge/license-MIT-blue)
 
+### 👉 [Try it live](https://prathmesh2492004.github.io/abacus-practice-studio/) 👈
+
 <img src="docs/screenshots/home.png" alt="Abacus Practice Studio home screen" width="85%">
 
 </div>
@@ -60,14 +62,18 @@ a **full answer review** and a **"Retry wrong sums"** button.
 
 ## 🚀 Getting started
 
-### Option 1 – just open it
+### Option 1 – use it online
+Open **<https://prathmesh2492004.github.io/abacus-practice-studio/>** on any phone, tablet or computer.
+Voice answers work there too, because the site is served over HTTPS.
+
+### Option 2 – run it on your computer
 Download or clone the repository and double-click **`index.html`**. That's it.
 
 ```bash
 git clone https://github.com/Prathmesh2492004/abacus-practice-studio.git
 ```
 
-### Option 2 – with voice answers (recommended)
+### Option 3 – run locally with voice answers
 Voice answers need the page to be served from `localhost` so the browser can remember microphone permission.
 On Windows, double-click **`start-app.bat`**, or run:
 
