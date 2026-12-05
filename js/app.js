@@ -1133,6 +1133,7 @@
     const name = routes[parts[0]] ? parts[0] : 'home';
     routes[name](parts.slice(1));
     $$('.nav a').forEach((a) => a.classList.toggle('active', a.dataset.route === name));
+    $('#about').hidden = name !== 'home';
     $('#nav').classList.remove('open');
     window.scrollTo(0, 0);
   }

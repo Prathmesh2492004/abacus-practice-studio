@@ -239,3 +239,13 @@ td.mono { font-family: "Consolas", monospace; }
 .mic-status { min-height: 1.3rem; margin-top: .5rem; font-size: .9rem; font-weight: 600; color: var(--muted); text-align: center; }
 .mic-status.on { color: var(--bad); }
 .mic-status.warn { color: var(--accent); }
+
+/* ---------- About / FAQ (home page) ---------- */
+.about { padding-top: 0; }
+.about[hidden] { display: none; }
+.about-list { margin: 0; padding-left: 1.2rem; }
+.about-list li { margin-bottom: .35rem; }
+.about details { border-top: 1px solid var(--line); padding: .7rem 0; }
+.about details:first-of-type { border-top: 0; }
+.about summary { cursor: pointer; font-weight: 600; }
+.about details p { margin: .5rem 0 0; color: var(--muted); }
